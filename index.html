@@ -2119,6 +2119,60 @@
         transition-duration: 0.01ms !important;
       }
     }
+  
+    /* === REDESIGNED VISUAL POLISH === */
+    .top-bar {
+      padding: 13px 15px;
+      border-radius: 26px;
+      background: linear-gradient(145deg, var(--glass-bg-elevated) 0%, var(--glass-bg) 100%);
+      border-color: var(--border-strong);
+    }
+    .user-avatar-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 15px;
+    }
+    .slot-card {
+      border-radius: 26px;
+      padding: 19px;
+      box-shadow: inset 0 1px 0 0 var(--glass-specular-top), 0 22px 46px -18px rgba(0,0,0,0.85);
+    }
+    .sub-name {
+      font-size: 20px;
+      letter-spacing: -0.45px;
+    }
+    .cluster-card {
+      border-radius: 20px;
+      padding: 14px;
+    }
+    .tariff-card-mid {
+      border-radius: 24px;
+      padding: 17px 18px;
+      transition: transform 0.18s cubic-bezier(0.22,1,0.36,1), border-color 0.22s ease;
+    }
+    .tariff-card-mid:active {
+      transform: scale(0.985);
+    }
+    .tariff-card-mid.popular {
+      transform: translateY(-1px);
+    }
+    .price-now {
+      font-size: 20px;
+      letter-spacing: -0.45px;
+    }
+    .bottom-nav {
+      border-radius: 28px;
+      padding: 6px;
+    }
+    .nav-btn {
+      border-radius: 22px;
+      font-weight: 800;
+      letter-spacing: -0.1px;
+    }
+    .nav-active-pill {
+      border-radius: 22px;
+    }
+
   </style>
 </head>
 <body>
@@ -2157,7 +2211,7 @@
           </div>
           <div class="wf-item liquid-glass w-anim" style="--d: 0.34s;">
             <div class="wf-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
-            <div><div class="wf-title">4 европейские локации</div><div class="wf-sub loc-inline-list"><span class="loc-chip"><svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="4" y="0" fill="#AE1C28"/><rect width="18" height="4" y="4" fill="#FFFFFF"/><rect width="18" height="4" y="8" fill="#21468B"/></svg> Нидерланды</span><span class="loc-chip"><svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="4" y="0" fill="#000000"/><rect width="18" height="4" y="4" fill="#DD0000"/><rect width="18" height="4" y="8" fill="#FFCE00"/></svg> Германия</span><span class="loc-chip"><svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#FFFFFF"/><rect x="5" y="0" width="3" height="12" fill="#003580"/><rect x="0" y="4.5" width="18" height="3" fill="#003580"/></svg> Финляндия</span><span class="loc-chip"><svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#006AA7"/><rect x="5" y="0" width="2.8" height="12" fill="#FECC02"/><rect x="0" y="4.6" width="18" height="2.8" fill="#FECC02"/></svg> Швеция</span></div></div>
+            <div><div class="wf-title">4 быстрые локации</div><div class="wf-sub loc-inline-list"><span class="loc-chip"><svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#006AA7"/><rect x="5" y="0" width="2.8" height="12" fill="#FECC02"/><rect x="0" y="4.6" width="18" height="2.8" fill="#FECC02"/></svg> Швеция</span><span class="loc-chip"><svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="4" y="0" fill="#000000"/><rect width="18" height="4" y="4" fill="#DD0000"/><rect width="18" height="4" y="8" fill="#FFCE00"/></svg> Германия</span><span class="loc-chip"><svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#FFFFFF"/><rect width="18" height="1.7" y="0" fill="#B22234"/><rect width="18" height="1.7" y="3.4" fill="#B22234"/><rect width="18" height="1.7" y="6.8" fill="#B22234"/><rect width="18" height="1.8" y="10.2" fill="#B22234"/><rect width="8" height="6.8" x="0" y="0" fill="#3C3B6E"/></svg> США</span><span class="loc-chip"><svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#FFFFFF"/><rect x="5" y="0" width="3" height="12" fill="#003580"/><rect x="0" y="4.5" width="18" height="3" fill="#003580"/></svg> Финляндия</span></div></div>
           </div>
           <div class="wf-item liquid-glass w-anim" style="--d: 0.40s;">
             <div class="wf-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></div>
@@ -2202,7 +2256,7 @@
       <div id="trialCardContainer"></div>
       <div class="section-head">
         <span class="section-title">Тарифные планы</span>
-        <span class="section-badge flags-badge-row" title="Доступны все европейские локации в подписке"></span>
+        <span class="section-badge flags-badge-row" title="Швеция, Германия, США и Финляндия включены в подписку"></span>
       </div>
       <div id="tariffsList"></div>
       <div class="card liquid-glass ref-promo-banner" onclick="openReferralSection()">
@@ -2237,6 +2291,14 @@
         <div class="card liquid-glass">
           <div class="promo-row"><input id="promoInput" class="input-field" type="text" maxlength="32" placeholder="Введите промокод" autocomplete="off" /><button class="btn btn-primary" onclick="applyPromoCode()">Применить</button></div>
           <div id="activeDiscountBox"></div>
+        </div>
+
+        <div class="section-head">
+          <span class="section-title">История операций</span>
+          <button type="button" class="section-refresh-btn" onclick="loadUserHistory(true)">🔄 Обновить</button>
+        </div>
+        <div class="card liquid-glass glass-group" id="userHistoryCard">
+          <div style="padding:14px 16px;font-size:13px;color:var(--text-muted);">Нажмите «Обновить», чтобы загрузить историю пополнений и промокодов.</div>
         </div>
 
         <div class="section-head"><span class="section-title">Вопросы</span></div>
@@ -2314,7 +2376,7 @@
   </div>
 
   <div id="connectModal" class="modal-backdrop" onclick="closeModalOnBackdrop(event,'connectModal')">
-    <div class="modal-sheet"><div class="modal-handle"></div><div class="modal-head"><div class="modal-title"><span data-ce="5453965363286925977" data-fb="📱">📱</span> Подключить устройство</div><button class="modal-close" onclick="closeModal('connectModal')">×</button></div><div id="connectDeviceHint" style="font-size:13px;color:var(--text-muted);margin-bottom:10px;">Выберите устройство, которое хотите подключить:</div><div class="device-picker-grid" id="connectDeviceGrid"></div><div class="connect-apps-list" id="connectAppsList"></div><button id="connectBrowserFallbackBtn" class="btn btn-blue btn-full" style="margin-bottom:8px;display:none;" onclick="openConnectViaBrowser()">🌐 Не открылось? Запустить через браузер</button><button class="btn btn-secondary btn-full" onclick="copyActiveKey()"><span data-ce="5258032803534114934" data-fb="🔑">🔑</span> Скопировать ключ подписки вручную</button><button type="button" id="connectQrToggleBtn" class="btn btn-secondary btn-full" style="margin-top:8px;" onclick="toggleConnectQr()">📷 QR-код для сканирования</button><div id="connectQrBox" class="qr-box" style="display:none;"></div></div>
+    <div class="modal-sheet"><div class="modal-handle"></div><div class="modal-head"><div class="modal-title"><span data-ce="5453965363286925977" data-fb="📱">📱</span> Подключить устройство</div><button class="modal-close" onclick="closeModal('connectModal')">×</button></div><div id="connectSlotSwitcher" style="display:none;margin-bottom:10px;"></div><div id="connectDeviceHint" style="font-size:13px;color:var(--text-muted);margin-bottom:10px;">Выберите устройство, которое хотите подключить:</div><div class="device-picker-grid" id="connectDeviceGrid"></div><div class="connect-apps-list" id="connectAppsList"></div><button id="connectBrowserFallbackBtn" class="btn btn-blue btn-full" style="margin-bottom:8px;display:none;" onclick="openConnectViaBrowser()">🌐 Не открылось? Запустить через браузер</button><button class="btn btn-secondary btn-full" onclick="copyActiveKey()"><span data-ce="5258032803534114934" data-fb="🔑">🔑</span> Скопировать ключ подписки вручную</button><button type="button" id="connectQrToggleBtn" class="btn btn-secondary btn-full" style="margin-top:8px;" onclick="toggleConnectQr()">📷 QR-код для сканирования</button><div id="connectQrBox" class="qr-box" style="display:none;"></div></div>
   </div>
 
   <div id="sessionsModal" class="modal-backdrop" onclick="closeModalOnBackdrop(event,'sessionsModal')">
@@ -2641,7 +2703,7 @@
       return found ? found.name : tId;
     }
 
-    let COUNTRY_IDS = ['nl', 'de', 'fi', 'se'];
+    let COUNTRY_IDS = ['se', 'de', 'us', 'fi'];
     let selectedTariffCountries = COUNTRY_IDS.slice();
 
     function totalCountries() { return Math.max(1, CLUSTER_NODES.length); }
@@ -2964,24 +3026,24 @@
     }
 
     const COUNTRY_FLAGS = {
-      nl: '<svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="4" y="0" fill="#AE1C28"/><rect width="18" height="4" y="4" fill="#FFFFFF"/><rect width="18" height="4" y="8" fill="#21468B"/></svg>',
-      de: '<svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="4" y="0" fill="#000000"/><rect width="18" height="4" y="4" fill="#DD0000"/><rect width="18" height="4" y="8" fill="#FFCE00"/></svg>',
-      fi: '<svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#FFFFFF"/><rect x="5" y="0" width="3" height="12" fill="#003580"/><rect x="0" y="4.5" width="18" height="3" fill="#003580"/></svg>',
       se: '<svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#006AA7"/><rect x="5" y="0" width="2.8" height="12" fill="#FECC02"/><rect x="0" y="4.6" width="18" height="2.8" fill="#FECC02"/></svg>',
+      de: '<svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="4" y="0" fill="#000000"/><rect width="18" height="4" y="4" fill="#DD0000"/><rect width="18" height="4" y="8" fill="#FFCE00"/></svg>',
+      us: '<svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#FFFFFF"/><rect width="18" height="1.7" y="0" fill="#B22234"/><rect width="18" height="1.7" y="3.4" fill="#B22234"/><rect width="18" height="1.7" y="6.8" fill="#B22234"/><rect width="18" height="1.8" y="10.2" fill="#B22234"/><rect width="8" height="6.8" x="0" y="0" fill="#3C3B6E"/></svg>',
+      fi: '<svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#FFFFFF"/><rect x="5" y="0" width="3" height="12" fill="#003580"/><rect x="0" y="4.5" width="18" height="3" fill="#003580"/></svg>',
       globe: '<svg class="flag-svg" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#334155"/><circle cx="9" cy="6" r="4" fill="none" stroke="#e2e8f0" stroke-width="1.2"/><path d="M5 6h8M9 2c1.6 1.3 1.6 6.7 0 8M9 2c-1.6 1.3-1.6 6.7 0 8" fill="none" stroke="#e2e8f0" stroke-width="1.1"/></svg>'
     };
-    const COUNTRY_OFFSETS = { nl: 8, de: 4, fi: 0, se: 6 };
+    const COUNTRY_OFFSETS = { se: 4, de: 2, us: 18, fi: 0 };
     const COUNTRY_PROBES = {
-      nl: 'https://nl.wikipedia.org/',
+      se: 'https://sv.wikipedia.org/',
       de: 'https://de.wikipedia.org/',
-      fi: 'https://fi.wikipedia.org/',
-      se: 'https://sv.wikipedia.org/'
+      us: 'https://en.wikipedia.org/',
+      fi: 'https://fi.wikipedia.org/'
     };
     const CLUSTER_NODES = [
-      { id: 'nl', name: 'Нидерланды', city: 'Амстердам', offset: 8, probe_url: COUNTRY_PROBES.nl, flag: COUNTRY_FLAGS.nl },
-      { id: 'de', name: 'Германия', city: 'Берлин', offset: 4, probe_url: COUNTRY_PROBES.de, flag: COUNTRY_FLAGS.de },
-      { id: 'fi', name: 'Финляндия', city: 'Хельсинки', offset: 0, probe_url: COUNTRY_PROBES.fi, flag: COUNTRY_FLAGS.fi },
-      { id: 'se', name: 'Швеция', city: 'Стокгольм', offset: 6, probe_url: COUNTRY_PROBES.se, flag: COUNTRY_FLAGS.se }
+      { id: 'se', name: 'Швеция', city: 'Стокгольм', offset: 4, probe_url: COUNTRY_PROBES.se, flag: COUNTRY_FLAGS.se },
+      { id: 'de', name: 'Германия', city: 'Берлин', offset: 2, probe_url: COUNTRY_PROBES.de, flag: COUNTRY_FLAGS.de },
+      { id: 'us', name: 'США', city: 'Нью-Йорк', offset: 18, probe_url: COUNTRY_PROBES.us, flag: COUNTRY_FLAGS.us },
+      { id: 'fi', name: 'Финляндия', city: 'Хельсинки', offset: 0, probe_url: COUNTRY_PROBES.fi, flag: COUNTRY_FLAGS.fi }
     ];
 
     function applyCountryCatalog(items) {
@@ -2989,12 +3051,12 @@
       if (!list.length) return;
       const ids = list.map(c => String(c.id).toLowerCase());
       COUNTRY_IDS = ids;
-      Object.keys(COUNTRY_SOLO_MOD).forEach(key => { if (!ids.includes(key)) delete COUNTRY_SOLO_MOD[key]; });
+      window.COUNTRY_SOLO_MOD = window.COUNTRY_SOLO_MOD || {}; Object.keys(window.COUNTRY_SOLO_MOD).forEach(key => { if (!ids.includes(key)) delete window.COUNTRY_SOLO_MOD[key]; });
       CLUSTER_NODES.length = 0;
       list.forEach((c, idx) => {
         const id = String(c.id).toLowerCase();
         const mod = Number(c.solo_modifier);
-        if (Number.isFinite(mod)) COUNTRY_SOLO_MOD[id] = mod;
+        if (Number.isFinite(mod)) window.COUNTRY_SOLO_MOD[id] = mod;
         CLUSTER_NODES.push({
           id,
           name: String(c.name || id),
@@ -3394,6 +3456,18 @@
       const idx = subs[subIdx] ? subIdx : 0, sub = subs[idx];
       if (!sub || !sub.key) return showToast('Нет активной подписки');
       selectedSubIndex = idx; selectedSubId = Number(sub.id || 0); selectedSubKey = sub.key; selectedSubOpenToken = sub.open_tok || '';
+      const slotSw = document.getElementById('connectSlotSwitcher');
+      if (slotSw) {
+        if (subs.length > 1) {
+          slotSw.style.display = 'grid';
+          slotSw.style.gridTemplateColumns = '1fr 1fr';
+          slotSw.style.gap = '6px';
+          slotSw.innerHTML = subs.map((s, i) => `<button type="button" class="country-preset-btn ${i === idx ? 'active' : ''}" onclick="openConnectModal(${i}, '${selectedConnectDevice}')">Слот #${i + 1}: ${escapeHtml(s.name || 'Подписка')}</button>`).join('');
+        } else {
+          slotSw.style.display = 'none';
+          slotSw.innerHTML = '';
+        }
+      }
       detectedUserDevice = detectUserDevice();
       const initialDev = forcedDevice && DEVICE_CATALOG[forcedDevice] ? forcedDevice : detectedUserDevice;
       document.getElementById('connectBrowserFallbackBtn').style.display = 'none';
@@ -3402,6 +3476,42 @@
       if (qrBtn) qrBtn.textContent = '📷 QR-код для сканирования';
       selectConnectDevice(initialDev, true);
       openModal('connectModal');
+    }
+
+    async function loadUserHistory(notify = false) {
+      const card = document.getElementById('userHistoryCard');
+      if (!card) return;
+      if (!API_URL || !tg || !tg.initData) {
+        card.innerHTML = '<div style="padding:14px 16px;font-size:13px;color:var(--text-muted);">История доступна при открытии через кнопку бота.</div>';
+        return;
+      }
+      card.innerHTML = '<div style="padding:14px 16px;font-size:13px;color:var(--text-muted);">⏳ Загрузка истории...</div>';
+      try {
+        const resp = await fetch(`${API_URL}/api/user/history`, {
+          headers: { 'X-Telegram-Init-Data': tg.initData },
+          cache: 'no-store'
+        });
+        const data = await resp.json();
+        if (!resp.ok || !data || !data.ok) throw new Error('err');
+        const pays = Array.isArray(data.payments) ? data.payments : [];
+        const promos = Array.isArray(data.promos) ? data.promos : [];
+        if (!pays.length && !promos.length) {
+          card.innerHTML = '<div style="padding:14px 16px;font-size:13px;color:var(--text-muted);">Пока нет пополнений и активированных промокодов.</div>';
+        } else {
+          const rows = [];
+          pays.slice(0, 6).forEach(p => {
+            const stLabel = p.status === 'paid' ? '✅ Оплачено' : '⏳ Ожидает';
+            rows.push(`<div class="glass-group-row" style="cursor:default;"><span>💳 Пополнение <b>${Number(p.amount)} ₽</b> · <span style="color:var(--text-muted);font-size:12px;">${escapeHtml(p.date || '')}</span></span><span style="font-size:12px;font-weight:700;color:var(--status-ok);">${stLabel}</span></div>`);
+          });
+          promos.slice(0, 4).forEach(pr => {
+            rows.push(`<div class="glass-group-row" style="cursor:default;"><span>🏷 Промокод <b>${escapeHtml(pr.code)}</b></span><span style="font-size:12px;color:var(--text-muted);">${Number(pr.uses)} раз(а)</span></div>`);
+          });
+          card.innerHTML = rows.join('');
+        }
+        if (notify) { haptic('notify', 'success'); showToast('✅ История обновлена'); }
+      } catch (e) {
+        card.innerHTML = '<div style="padding:14px 16px;font-size:13px;color:var(--text-muted);">Не удалось загрузить историю операций.</div>';
+      }
     }
 
     function selectConnectDevice(devId, silent = false) {
@@ -3755,7 +3865,7 @@
 
     const FAQ_ITEMS = [
       { q: 'Как подключить VPN?', a: 'Откройте вкладку «Кабинет», нажмите кнопку «Подключить» на карточке активной подписки — приложение автоматически определит ваше устройство (включая Linux) и предложит импорт в Happ, V2rayTun, Hiddify, Incy или Nekobox.' },
-      { q: 'Сколько стран доступно?', a: 'Сейчас доступны 4 европейские локации: Нидерланды, Германия, Финляндия и Швеция. Все серверы работают на высокой скорости и включены в любой тариф без доплат.' },
+      { q: 'Сколько стран доступно?', a: 'Сейчас доступны 4 высокоскоростные локации: Швеция, Германия, США и Финляндия. Все серверы включены в любой тариф без доплат.' },
       { q: 'Как работает автопродление?', a: 'Списаний с банковской карты нет. Вы можете включить тумблер «Автопродление с баланса» в Настройках — тогда при наличии средств на внутреннем балансе бота подписка продлится автоматически.' },
       { q: 'Не работает подключение', a: 'Проверьте остаток гигабайт и срок подписки в разделе «Кабинет», обновите профиль подписки внутри приложения и попробуйте выбрать другую локацию. Если проблема сохраняется — нажмите «Поддержка (чат в боте)».' }
     ];
