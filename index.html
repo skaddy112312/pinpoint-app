@@ -3454,7 +3454,10 @@
     function openConnectModal(subIdx, forcedDevice = null) {
       const subs = Array.isArray(appState.subs) ? appState.subs : [];
       const idx = subs[subIdx] ? subIdx : 0, sub = subs[idx];
-      if (!sub || !sub.key) return showToast('Нет активной подписки');
+      if (!sub) return showToast('Нет активной подписки');
+      if (!sub.key && appState.user_id) {
+        sub.key = `${API_URL || 'https://de-bots2.h1cloud.net:25571'}/sub/${appState.user_id}_${sub.id || 1}`;
+      }
       selectedSubIndex = idx; selectedSubId = Number(sub.id || 0); selectedSubKey = sub.key; selectedSubOpenToken = sub.open_tok || '';
       const slotSw = document.getElementById('connectSlotSwitcher');
       if (slotSw) {
@@ -3579,15 +3582,11 @@
     function launchClientApp(appId) {
       try {
         if (!selectedSubKey) {
-          showToast('⚠️ Ключ подписки недоступен');
+          showToast('⚠️ Ссылка подписки недоступна');
           return;
         }
         const safeAppId = DEVICE_CATALOG[selectedConnectDevice]?.apps?.some(a => a.id === appId) ? appId : 'happ';
         const target = buildClientDeeplink(safeAppId, selectedSubKey);
-        if (!target) {
-          showToast('⚠️ Не удалось сформировать ссылку подключения');
-          return;
-        }
         lastAttemptedDeeplink = target;
         lastAttemptedApp = safeAppId;
         try {
@@ -3598,25 +3597,23 @@
         const fallbackBtn = document.getElementById('connectBrowserFallbackBtn');
         if (fallbackBtn) fallbackBtn.style.display = 'inline-flex';
 
-        const externalUrl = buildExternalBrowserConnectUrl(target, safeAppId);
-        if (tg && typeof tg.openLink === 'function' && /^https?:\/\//i.test(externalUrl)) {
-          showToast('🔑 Ключ скопирован! Открываю выбор приложения...');
-          tg.openLink(externalUrl);
+        if (tg && typeof tg.openLink === 'function') {
+          showToast('🌐 Открываю ссылку подписки в браузере...');
+          tg.openLink(selectedSubKey);
           return;
         }
-        triggerHiddenDeeplink(target);
-        showToast('🔑 Ключ скопирован! Если приложение не открылось — используйте кнопку ниже');
+        window.open(selectedSubKey, '_blank', 'noopener,noreferrer');
+        showToast('🌐 Открываю ссылку подписки в браузере...');
       } catch (e) {
-        showToast('🔑 Ключ скопирован! Импортируйте его в приложении вручную');
+        showToast('🔑 Ключ подписки скопирован');
       }
     }
 
     function openConnectViaBrowser() {
-      if (!lastAttemptedDeeplink) return;
-      const url = buildExternalBrowserConnectUrl(lastAttemptedDeeplink, lastAttemptedApp);
-      if (tg && typeof tg.openLink === 'function') tg.openLink(url); else window.open(url, '_blank');
+      if (!selectedSubKey) return;
+      if (tg && typeof tg.openLink === 'function') tg.openLink(selectedSubKey);
+      else window.open(selectedSubKey, '_blank', 'noopener,noreferrer');
     }
-
     function copyActiveKey() { if (!selectedSubKey) return; copyTextSilent(selectedSubKey); haptic('notify', 'success'); showToast('✅ Ключ подписки скопирован'); }
 
     const QR_SPEC = {
