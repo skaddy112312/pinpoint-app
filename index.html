@@ -300,15 +300,14 @@
       --switch-knob-on: #0b1102;
     }
 
-    /* ICE theme — New Year edition: aurora, stars, snow and Christmas lights */
+    /* WINTER theme — Frosty Nordic midnight glass & crystalline snowfall */
     [data-theme="ice"] body {
-      background-color: #040a19;
+      background-color: #050d1f;
       background-image:
-        radial-gradient(120% 80% at 50% -10%, rgba(125,211,252,0.28), transparent 58%),
-        radial-gradient(85% 60% at 100% 100%, rgba(253,230,138,0.13), transparent 55%),
-        radial-gradient(70% 52% at 0% 100%, rgba(94,234,212,0.13), transparent 60%),
-        radial-gradient(130% 45% at 50% 108%, rgba(224,242,254,0.10), transparent 62%),
-        linear-gradient(180deg, #040a19 0%, #07142c 45%, #040a19 100%);
+        radial-gradient(125% 75% at 50% -12%, rgba(56,189,248,0.26), transparent 60%),
+        radial-gradient(85% 60% at 88% 18%, rgba(165,243,252,0.16), transparent 55%),
+        radial-gradient(90% 65% at 15% 95%, rgba(30,64,175,0.22), transparent 62%),
+        linear-gradient(180deg, #050d1f 0%, #091834 50%, #050b18 100%);
     }
     [data-theme="ice"] body::after {
       content: "";
@@ -316,159 +315,103 @@
       inset: 0;
       z-index: 0;
       pointer-events: none;
-      opacity: 0.62;
+      opacity: 0.45;
       background-image:
-        radial-gradient(1.7px 1.7px at 9% 14%, rgba(255,255,255,0.95), transparent 60%),
-        radial-gradient(1.4px 1.4px at 22% 31%, rgba(186,230,253,0.90), transparent 60%),
-        radial-gradient(1.8px 1.8px at 37% 9%, rgba(253,230,138,0.85), transparent 60%),
-        radial-gradient(1.5px 1.5px at 51% 24%, rgba(255,255,255,0.90), transparent 60%),
-        radial-gradient(1.3px 1.3px at 66% 13%, rgba(196,181,253,0.85), transparent 60%),
-        radial-gradient(1.8px 1.8px at 82% 27%, rgba(255,255,255,0.92), transparent 60%),
-        radial-gradient(1.4px 1.4px at 93% 8%, rgba(186,230,253,0.88), transparent 60%),
-        radial-gradient(1.5px 1.5px at 14% 62%, rgba(255,255,255,0.80), transparent 60%),
-        radial-gradient(1.3px 1.3px at 29% 79%, rgba(253,230,138,0.78), transparent 60%),
-        radial-gradient(1.6px 1.6px at 45% 58%, rgba(186,230,253,0.82), transparent 60%),
-        radial-gradient(1.4px 1.4px at 61% 73%, rgba(255,255,255,0.78), transparent 60%),
-        radial-gradient(1.7px 1.7px at 76% 56%, rgba(196,181,253,0.80), transparent 60%),
-        radial-gradient(1.3px 1.3px at 88% 82%, rgba(253,230,138,0.76), transparent 60%),
-        radial-gradient(1.5px 1.5px at 96% 49%, rgba(255,255,255,0.82), transparent 60%);
-      animation: nyStarTwinkle 5.5s ease-in-out infinite alternate;
+        radial-gradient(1.5px 1.5px at 12% 16%, rgba(224,242,254,0.9), transparent 65%),
+        radial-gradient(1.2px 1.2px at 34% 28%, rgba(186,230,253,0.85), transparent 65%),
+        radial-gradient(1.6px 1.6px at 64% 12%, rgba(240,249,255,0.9), transparent 65%),
+        radial-gradient(1.3px 1.3px at 84% 24%, rgba(125,211,252,0.8), transparent 65%),
+        radial-gradient(1.4px 1.4px at 22% 72%, rgba(224,242,254,0.75), transparent 65%),
+        radial-gradient(1.5px 1.5px at 74% 68%, rgba(186,230,253,0.75), transparent 65%);
+      animation: nyStarTwinkle 6s ease-in-out infinite alternate;
     }
-    @keyframes nyStarTwinkle { from { opacity: 0.34; } to { opacity: 0.78; } }
+    @keyframes nyStarTwinkle { from { opacity: 0.28; } to { opacity: 0.62; } }
     [data-theme="ice"] .liquid-glass {
-      border-color: rgba(186,230,253,0.30);
-    }
-    [data-theme="ice"] .liquid-glass::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      background:
-        linear-gradient(135deg, rgba(255,255,255,0.09) 0%, transparent 42%, rgba(125,211,252,0.06) 100%),
-        radial-gradient(80% 55% at 84% -10%, rgba(253,230,138,0.08), transparent 62%);
-      z-index: 0;
+      border-color: rgba(125,211,252,0.28);
+      box-shadow:
+        inset 0 1px 0 0 rgba(224,242,254,0.34),
+        inset 0 -1px 0 0 rgba(56,189,248,0.12),
+        0 20px 44px -16px rgba(2,6,23,0.92);
     }
     [data-theme="ice"] .top-bar {
-      background: linear-gradient(135deg, rgba(125,211,252,0.14) 0%, rgba(253,230,138,0.06) 44%, rgba(167,139,250,0.11) 100%), var(--glass-bg);
-      border-color: rgba(125,211,252,0.34);
-      box-shadow:
-        inset 0 1px 0 0 rgba(224,242,254,0.42),
-        inset 0 -1px 0 0 rgba(94,234,212,0.10),
-        0 16px 36px -18px rgba(1,4,16,0.95),
-        0 0 32px -13px rgba(125,211,252,0.45);
-    }
-    [data-theme="ice"] .card {
-      box-shadow: inset 0 1px 0 0 rgba(224,242,254,0.14), var(--glass-shadow);
-    }
-    [data-theme="ice"] .bottom-nav {
-      border-color: rgba(125,211,252,0.26);
-      box-shadow:
-        inset 0 1px 0 0 rgba(224,242,254,0.26),
-        0 0 30px -12px rgba(125,211,252,0.38),
-        0 12px 28px rgba(1,4,16,0.72);
+      background: linear-gradient(135deg, rgba(56,189,248,0.16) 0%, rgba(15,23,42,0.78) 55%, rgba(125,211,252,0.12) 100%);
+      border-color: rgba(125,211,252,0.36);
     }
     [data-theme="ice"] .balance-pill {
-      background: linear-gradient(135deg, rgba(253,230,138,0.18), rgba(125,211,252,0.20) 55%, rgba(167,139,250,0.16));
-      border-color: rgba(253,230,138,0.30);
-      box-shadow: inset 0 1px 0 0 rgba(255,255,255,0.30), 0 0 18px -8px rgba(253,230,138,0.55);
+      background: linear-gradient(135deg, rgba(125,211,252,0.20), rgba(56,189,248,0.12));
+      border-color: rgba(125,211,252,0.36);
     }
     [data-theme="ice"] .dot-live {
-      box-shadow: 0 0 0 3px rgba(125,211,252,0.12), 0 0 12px rgba(125,211,252,0.95);
+      background: #7dd3fc;
+      box-shadow: 0 0 0 3px rgba(125,211,252,0.16), 0 0 12px rgba(125,211,252,0.9);
     }
     [data-theme="ice"] .ny-flake-badge {
-      animation: nyBadgeTwinkle 4.2s ease-in-out infinite;
+      animation: nyBadgeTwinkle 4.5s ease-in-out infinite;
     }
     @keyframes nyBadgeTwinkle {
-      0%, 100% { transform: rotate(-7deg) scale(0.94); opacity: 0.72; }
-      50% { transform: rotate(7deg) scale(1.10); opacity: 1; }
+      0%, 100% { transform: rotate(-6deg) scale(0.95); opacity: 0.78; }
+      50% { transform: rotate(6deg) scale(1.06); opacity: 1; }
     }
-    [data-theme="ice"] .ny-bulb:nth-child(4n+1) { background: #7dd3fc; box-shadow: 0 0 11px #7dd3fc, 0 0 22px rgba(125,211,252,0.55); }
-    [data-theme="ice"] .ny-bulb:nth-child(4n+2) { background: #fde68a; box-shadow: 0 0 11px #fde68a, 0 0 22px rgba(253,230,138,0.50); }
-    [data-theme="ice"] .ny-bulb:nth-child(4n+3) { background: #a78bfa; box-shadow: 0 0 11px #a78bfa, 0 0 22px rgba(167,139,250,0.50); }
-    [data-theme="ice"] .ny-bulb:nth-child(4n) { background: #5eead4; box-shadow: 0 0 11px #5eead4, 0 0 22px rgba(94,234,212,0.50); }
     .ice-scene { display: none; position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
     [data-theme="ice"] .ice-scene { display: block; }
     .ice-aurora {
-      --rot: -14deg;
+      --rot: -10deg;
       position: absolute;
       width: 170%;
-      height: 56%;
+      height: 48%;
       border-radius: 50%;
-      filter: blur(46px);
-      opacity: 0.58;
+      filter: blur(52px);
+      opacity: 0.44;
       mix-blend-mode: screen;
-      animation: auroraDrift 20s ease-in-out infinite alternate;
+      animation: auroraDrift 22s ease-in-out infinite alternate;
     }
     .ice-aurora.a1 {
-      top: -18%;
-      left: -45%;
-      background: linear-gradient(100deg, transparent 0%, rgba(94,234,212,0.42) 22%, rgba(125,211,252,0.30) 42%, rgba(167,139,250,0.18) 62%, transparent 84%);
+      top: -16%;
+      left: -40%;
+      background: linear-gradient(100deg, transparent 0%, rgba(56,189,248,0.34) 28%, rgba(165,243,252,0.22) 55%, transparent 85%);
     }
     .ice-aurora.a2 {
-      --rot: 12deg;
-      top: 7%;
-      right: -55%;
-      background: linear-gradient(260deg, transparent 0%, rgba(167,139,250,0.36) 24%, rgba(94,234,212,0.24) 50%, transparent 80%);
-      animation-duration: 26s;
+      --rot: 9deg;
+      top: 10%;
+      right: -45%;
+      background: linear-gradient(260deg, transparent 0%, rgba(99,102,241,0.24) 30%, rgba(125,211,252,0.20) 58%, transparent 82%);
+      animation-duration: 28s;
       animation-direction: alternate-reverse;
-      opacity: 0.46;
+      opacity: 0.36;
     }
     @keyframes auroraDrift {
-      from { transform: rotate(var(--rot)) translate3d(-3%, 0, 0) scaleY(0.95); }
-      to { transform: rotate(var(--rot)) translate3d(3%, -2%, 0) scaleY(1.07); }
+      from { transform: rotate(var(--rot)) translate3d(-3%, 0, 0) scaleY(0.96); }
+      to { transform: rotate(var(--rot)) translate3d(3%, -2%, 0) scaleY(1.05); }
     }
     .ice-moon {
       position: absolute;
-      top: 8%;
-      right: 9%;
-      width: 56px;
-      height: 56px;
+      top: 7%;
+      right: 8%;
+      width: 48px;
+      height: 48px;
       border-radius: 50%;
-      background: radial-gradient(circle at 36% 32%, #fffbe8 0%, #fde68a 38%, rgba(253,230,138,0.40) 62%, transparent 73%);
-      box-shadow: 0 0 32px 8px rgba(253,230,138,0.20), 0 0 90px 30px rgba(125,211,252,0.08);
-      opacity: 0.82;
-      animation: moonGlow 7s ease-in-out infinite alternate;
-    }
-    @keyframes moonGlow {
-      from { opacity: 0.62; filter: blur(0.2px); }
-      to { opacity: 0.92; filter: blur(0); }
+      background: radial-gradient(circle at 35% 35%, #f0f9ff 0%, rgba(186,230,253,0.55) 48%, transparent 74%);
+      box-shadow: 0 0 28px 6px rgba(125,211,252,0.22);
+      opacity: 0.72;
     }
     .ice-hills {
       position: absolute;
       left: -10%;
       right: -10%;
       bottom: -2%;
-      height: 27vh;
-      background: linear-gradient(180deg, rgba(186,230,253,0.18) 0%, rgba(10,30,62,0.92) 24%, #040a19 100%);
-      clip-path: polygon(0 58%, 12% 40%, 26% 62%, 40% 30%, 55% 55%, 68% 36%, 82% 58%, 100% 42%, 100% 100%, 0 100%);
-      opacity: 0.88;
-      filter: drop-shadow(0 -3px 10px rgba(224,242,254,0.10));
+      height: 22vh;
+      background: linear-gradient(180deg, rgba(125,211,252,0.14) 0%, rgba(8,23,52,0.92) 30%, #040917 100%);
+      clip-path: polygon(0 62%, 18% 44%, 36% 64%, 55% 38%, 74% 58%, 90% 42%, 100% 56%, 100% 100%, 0 100%);
+      opacity: 0.85;
     }
     .ice-hills.h2 {
-      height: 19vh;
-      bottom: -5%;
-      background: linear-gradient(180deg, rgba(125,211,252,0.12) 0%, rgba(5,15,36,0.98) 32%, #030814 100%);
-      clip-path: polygon(0 62%, 15% 44%, 32% 66%, 48% 38%, 64% 62%, 78% 42%, 92% 64%, 100% 50%, 100% 100%, 0 100%);
-      opacity: 0.96;
+      height: 15vh;
+      bottom: -4%;
+      background: linear-gradient(180deg, rgba(186,230,253,0.10) 0%, rgba(5,14,34,0.98) 35%, #030712 100%);
+      clip-path: polygon(0 66%, 22% 48%, 45% 68%, 68% 44%, 86% 64%, 100% 50%, 100% 100%, 0 100%);
+      opacity: 0.94;
     }
-    [data-theme="ice"] .ny-bulb { animation: iceBulbTwinkle 2.4s ease-in-out infinite alternate; }
-    @keyframes iceBulbTwinkle { 0% { opacity: 0.5; transform: translateY(0) scale(0.90); } 100% { opacity: 1; transform: translateY(1px) scale(1.12); } }
-    .ny-greeting {
-      display: none;
-      align-items: center;
-      font-size: 8.5px;
-      font-weight: 800;
-      letter-spacing: 0.25px;
-      white-space: nowrap;
-      flex-shrink: 0;
-      color: #fde68a;
-      padding: 2px 6px;
-      border-radius: 999px;
-      border: 1px solid rgba(253,230,138,0.38);
-      background: linear-gradient(135deg, rgba(253,230,138,0.14), rgba(125,211,252,0.10));
-      box-shadow: 0 0 12px -4px rgba(253,230,138,0.55);
-    }
-    [data-theme="ice"] .ny-greeting { display: inline-flex; }
+    .ny-greeting { display: none; }
     @media (max-width: 380px) { .ny-greeting { display: none !important; } }
 
     :root {
@@ -2234,7 +2177,7 @@
           <svg class="ny-santa-hat small" viewBox="0 0 64 54" fill="none" aria-hidden="true"><path d="M10 38 C14 14, 34 6, 48 16 C42 22, 42 32, 46 38 Z" fill="#dc2626"/><rect x="6" y="35" width="43" height="10" rx="5" fill="#f8fafc"/><circle cx="51" cy="18" r="6" fill="#f8fafc"/></svg>
         </div>
         <div style="min-width: 0;">
-          <div class="brand-title-row"><span class="brand-title" id="userDisplayName">PinPoint VPN</span><span class="ny-flake-badge" title="Новогодняя тема">🎄</span><span class="ny-greeting">С Новым годом!</span></div>
+          <div class="brand-title-row"><span class="brand-title" id="userDisplayName">PinPoint VPN</span><span class="ny-flake-badge" title="Зимняя тема">❄️</span><span class="ny-greeting">С Новым годом!</span></div>
           <div class="brand-sub" id="userBadge">ID: —</div>
         </div>
       </div>
@@ -2327,7 +2270,7 @@
             <button type="button" class="theme-option" data-theme-id="gold" onclick="selectTheme('gold')"><div class="theme-swatch" style="background:linear-gradient(135deg,#181209,#382910);"><span class="theme-swatch-dot" style="background:#fbbf24;color:#fbbf24;"></span></div><div class="theme-meta"><div class="theme-name">Янтарь</div><div class="theme-sub">Графит и золото</div></div></button>
             <button type="button" class="theme-option" data-theme-id="volt" onclick="selectTheme('volt')"><div class="theme-swatch" style="background:linear-gradient(135deg,#0c1108,#1e2914);"><span class="theme-swatch-dot" style="background:#caff33;color:#caff33;"></span></div><div class="theme-meta"><div class="theme-name">Лайм</div><div class="theme-sub">Карбон и вольт</div></div></button>
             <button type="button" class="theme-option" data-theme-id="daylight" onclick="selectTheme('daylight')"><div class="theme-swatch" style="background:linear-gradient(135deg,#ffffff,#dce6f7);"><span class="theme-swatch-dot" style="background:#2563eb;color:#2563eb;"></span></div><div class="theme-meta"><div class="theme-name">Светлая</div><div class="theme-sub">Воздушное стекло</div></div></button>
-            <button type="button" class="theme-option" data-theme-id="ice" onclick="selectTheme('ice')"><div class="theme-swatch" style="background:linear-gradient(135deg,#04102a,#0d3b66 55%,#3b2a5e);"><span class="theme-swatch-dot" style="background:#fde68a;color:#fde68a;"></span></div><div class="theme-meta"><div class="theme-name">❄️ Новогодний лёд</div><div class="theme-sub">Снег, гирлянды и сияние</div></div></button>
+            <button type="button" class="theme-option" data-theme-id="ice" onclick="selectTheme('ice')"><div class="theme-swatch" style="background:linear-gradient(135deg,#04102a,#0d3b66 55%,#3b2a5e);"><span class="theme-swatch-dot" style="background:#fde68a;color:#fde68a;"></span></div><div class="theme-meta"><div class="theme-name">❄️ Зимний иней</div><div class="theme-sub">Морозное стекло и снег</div></div></button>
           </div>
           <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--border);">
             <div class="setting-title">📐 Масштаб приложения</div>
@@ -3593,26 +3536,30 @@
         try {
           recordDeviceSession(selectedSubIndex, selectedSubId, selectedConnectDevice, safeAppId);
         } catch (e) {}
-        copyTextSilent(selectedSubKey);
 
         const fallbackBtn = document.getElementById('connectBrowserFallbackBtn');
         if (fallbackBtn) fallbackBtn.style.display = 'inline-flex';
 
-        // Avoid navigating WebView directly to custom schemes (happ://, v2raytun://, etc.),
-        // which causes net::ERR_UNKNOWN_URL_SCHEME in Telegram WebView.
-        if (API_URL && selectedSubOpenToken && tg && typeof tg.openLink === 'function') {
-          showToast('🔑 Ключ скопирован! Открываю страницу импорта...');
-          tg.openLink(buildExternalBrowserConnectUrl(target, safeAppId));
+        if (API_URL && selectedSubOpenToken) {
+          const browserUrl = buildExternalBrowserConnectUrl(target, safeAppId);
+          if (tg && typeof tg.openLink === 'function') {
+            tg.openLink(browserUrl);
+          } else {
+            window.open(browserUrl, '_blank', 'noopener,noreferrer');
+          }
+          showToast('🌐 Открываю ссылку в браузере для запуска приложения...');
           return;
         }
+
+        const localFallbackUrl = buildExternalBrowserConnectUrl(target, safeAppId);
         if (tg && typeof tg.openLink === 'function') {
-          showToast('🔑 Ключ скопирован! Откройте приложение и нажмите «Импорт из буфера»');
-          return;
+          tg.openLink(localFallbackUrl);
+        } else {
+          window.open(localFallbackUrl, '_blank', 'noopener,noreferrer');
         }
-        triggerHiddenDeeplink(target);
-        showToast('🔑 Ключ скопирован! Если приложение не открылось — используйте кнопку ниже');
+        showToast('🌐 Открываю страницу запуска приложения...');
       } catch (e) {
-        showToast('🔑 Ключ скопирован! Импортируйте его в приложении вручную');
+        showToast('⚠️ Не удалось открыть ссылку');
       }
     }
 
