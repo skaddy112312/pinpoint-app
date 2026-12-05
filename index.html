@@ -3456,7 +3456,7 @@
       const idx = subs[subIdx] ? subIdx : 0, sub = subs[idx];
       if (!sub) return showToast('Нет активной подписки');
       if (!sub.key && appState.user_id) {
-        sub.key = `${API_URL || 'https://de-bots2.h1cloud.net:25571'}/sub/${appState.user_id}_${sub.id || 1}`;
+        sub.key = `${API_URL || 'https://d02503fb.se-p1.hopnode.icu'}/sub/${appState.user_id}_${sub.id || 1}`;
       }
       selectedSubIndex = idx; selectedSubId = Number(sub.id || 0); selectedSubKey = sub.key; selectedSubOpenToken = sub.open_tok || '';
       const slotSw = document.getElementById('connectSlotSwitcher');
